@@ -1,0 +1,5 @@
+{
+  "name": "Newsite",
+  "description": "Minimal web site migrated from PHP to Node.js and Express.",
+  "requestFramePermissions": []
+}
