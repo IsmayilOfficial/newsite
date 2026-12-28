@@ -5,9 +5,10 @@ import { SavedMessage, SITE_PROFILE } from '../data/portfolioData';
 const STORAGE_KEY = 'newsite_saved_messages_v1';
 
 const TOPIC_OPTIONS = [
-  'Product & System Architecture',
-  'Design System Consulting',
-  'Technical Advisory',
+  'Full-Time QA Role (Baku / Hybrid)',
+  'Freelance QA & Test Automation',
+  'Data / BI Analysis Inquiry',
+  'Web or AI Prototype Collaboration',
   'General Inquiry',
 ];
 

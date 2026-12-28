@@ -8,9 +8,9 @@ interface AboutSectionProps {
 
 const TRACKS: ('All' | TimelineEntry['track'])[] = [
   'All',
-  'Engineering',
-  'Design',
-  'Leadership',
+  'QA & Testing',
+  'IT Systems',
+  'Builder',
 ];
 
 export const AboutSection: React.FC<AboutSectionProps> = ({
@@ -36,17 +36,17 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             id="about-heading"
             className="font-editorial text-3xl sm:text-4xl font-semibold text-[#18181B] tracking-tight text-balance"
           >
-            Twelve years bridging editorial craft and resilient backend systems.
+            Four years in IT operations, focused on QA engineering and resilient builds.
           </h2>
         </div>
 
         <div className="lg:col-span-7 space-y-5 text-base text-[#3F3F46] leading-relaxed max-w-[65ch]">
           <p>
-            I began building for the web with minimal server scripts and clean HTML templates—learning early that speed, legibility, and clear architecture matter far more than bloated abstractions. Today, I help founders, publishers, and engineering teams turn complex product ideas into quiet, dependable software.
+            I&apos;m Ismayil Tahmazov, an IT Specialist with 4+ years of hands-on infrastructure support at Efir-az MMC, now focused on manual and automated QA engineering. I test web applications for real business logic—regression, role permissions, API behavior in Postman, and calculated report accuracy verified directly in SQL.
           </p>
           {!compact && (
             <p>
-              My work spans the full stack: from type-safe Node.js APIs and database schemas down to Swiss-inspired grid systems, WCAG AA accessibility compliance, and sub-second rendering budgets. Whether modernizing a legacy codebase or shaping a new design system from scratch, I optimize for maintainability years after launch.
+              My GitHub spans over 140 repositories dating back to 2019 across Android (Kotlin and Java), Python &amp; Jupyter data analysis, Swift, and modern TypeScript, React, and Rust prototypes. I build rapidly with AI tools and treat every project as a live test lab—hunting edge cases, verifying real vs. simulated boundaries, and fixing root causes rather than symptoms.
             </p>
           )}
           <div className="pt-1 flex flex-wrap items-center gap-6 text-xs font-mono text-[#57534E]">

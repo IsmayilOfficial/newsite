@@ -107,17 +107,28 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
             <p className="text-xs font-mono text-[#57534E]">
               {project.stack.join(' · ')}
             </p>
-            <button
-              type="button"
-              onClick={() => {
-                onClose();
-                onContact();
-              }}
-              className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-sm font-medium text-white bg-[#2563EB] hover:bg-[#1D4ED8] rounded-lg transition-colors whitespace-nowrap shrink-0 min-h-[40px] cursor-pointer"
-            >
-              <span>Discuss a Similar Project</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </button>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <a
+                href={project.repoUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-sm font-medium text-[#18181B] bg-white border border-[#E5E5E2] hover:border-[#18181B] rounded-lg transition-colors whitespace-nowrap min-h-[40px]"
+              >
+                <span>Open on GitHub</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <button
+                type="button"
+                onClick={() => {
+                  onClose();
+                  onContact();
+                }}
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-sm font-medium text-white bg-[#2563EB] hover:bg-[#1D4ED8] rounded-lg transition-colors whitespace-nowrap min-h-[40px] cursor-pointer"
+              >
+                <span>Discuss Project</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </button>
+            </div>
           </div>
         </div>
       </div>

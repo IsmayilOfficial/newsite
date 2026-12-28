@@ -7,6 +7,7 @@ interface MediaFrameProps {
   subtitle?: string;
   className?: string;
   aspectClassName?: string;
+  imgClassName?: string;
 }
 
 export const MediaFrame: React.FC<MediaFrameProps> = ({
@@ -16,6 +17,7 @@ export const MediaFrame: React.FC<MediaFrameProps> = ({
   subtitle,
   className = '',
   aspectClassName = 'aspect-[4/3]',
+  imgClassName = 'object-center',
 }) => {
   const [hasError, setHasError] = useState(false);
 
@@ -51,7 +53,7 @@ export const MediaFrame: React.FC<MediaFrameProps> = ({
         alt={alt}
         referrerPolicy="no-referrer"
         onError={() => setHasError(true)}
-        className="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+        className={`w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] ${imgClassName}`}
       />
     </div>
   );

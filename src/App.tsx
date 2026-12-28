@@ -106,6 +106,7 @@ export const App: React.FC = () => {
                       title={SITE_PROFILE.fullName}
                       subtitle={SITE_PROFILE.title}
                       aspectClassName="aspect-[3/4] lg:aspect-auto lg:h-full lg:min-h-[460px]"
+                      imgClassName="object-top"
                       className="w-full h-full"
                     />
                   </div>

@@ -10,8 +10,8 @@ interface NotesSectionProps {
 
 const TOPICS: ('All' | NoteArticle['category'])[] = [
   'All',
+  'QA Craft',
   'Architecture',
-  'Design Systems',
   'Field Notes',
 ];
 
@@ -33,12 +33,12 @@ export const NotesSection: React.FC<NotesSectionProps> = ({
     <section aria-labelledby="notes-heading" className="space-y-8">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div className="space-y-2 max-w-xl">
-          <p className="text-xs font-medium text-[#57534E]">Writing &amp; Field Notes</p>
+          <p className="text-xs font-medium text-[#57534E]">QA &amp; Engineering Notes</p>
           <h2
             id="notes-heading"
             className="font-editorial text-3xl sm:text-4xl font-semibold text-[#18181B] tracking-tight text-balance"
           >
-            Essays on interface restraint, systems, and web longevity.
+            Notes on QA discipline, SQL checks, and lessons across 142 repositories.
           </h2>
         </div>
 

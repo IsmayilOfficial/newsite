@@ -11,10 +11,10 @@ interface ProjectsShowcaseProps {
 
 const CATEGORIES: ('All' | ProjectItem['category'])[] = [
   'All',
-  'Web Systems',
-  'Design Systems',
-  'Editorial',
-  'Open Source',
+  'Security',
+  'AI Tools',
+  'Data & BI',
+  'Media & Web',
 ];
 
 export const ProjectsShowcase: React.FC<ProjectsShowcaseProps> = ({
@@ -35,12 +35,12 @@ export const ProjectsShowcase: React.FC<ProjectsShowcaseProps> = ({
     <section aria-labelledby="work-heading" className="space-y-8">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div className="space-y-2 max-w-xl">
-          <p className="text-xs font-medium text-[#57534E]">Selected Works</p>
+          <p className="text-xs font-medium text-[#57534E]">GitHub Showcase · @IsmayilOfficial</p>
           <h2
             id="work-heading"
             className="font-editorial text-3xl sm:text-4xl font-semibold text-[#18181B] tracking-tight text-balance"
           >
-            Architecture, publishing systems, and tactile UI craft.
+            Security prototypes, AI tools, data analytics, and web apps.
           </h2>
         </div>
 
@@ -94,7 +94,7 @@ export const ProjectsShowcase: React.FC<ProjectsShowcaseProps> = ({
               ) : (
                 <div className="px-6 pt-6 pb-2 flex items-center justify-between border-b border-[#E5E5E2] bg-[#F8F8F7]">
                   <span className="text-xs font-mono text-[#57534E]">
-                    Typographic Edition
+                    GitHub Repository
                   </span>
                   <span className="text-xs font-mono tabular-nums text-[#57534E]">
                     {project.year}
@@ -143,7 +143,7 @@ export const ProjectsShowcase: React.FC<ProjectsShowcaseProps> = ({
             onClick={onViewAll}
             className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-[#18181B] bg-white border border-[#E5E5E2] hover:border-[#18181B] rounded-lg transition-colors whitespace-nowrap cursor-pointer"
           >
-            <span>Browse Full Project Archive ({PROJECTS.length})</span>
+            <span>Browse Featured GitHub Work ({PROJECTS.length})</span>
             <ArrowUpRight className="w-4 h-4" />
           </button>
         </div>
